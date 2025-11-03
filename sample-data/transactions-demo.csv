@@ -1,0 +1,27 @@
+Date,Time,Amount,Vendor,Category,Location,Status,Reason
+2025-10-23,08:24,76.45,WholeFoods,Groceries,Seattle,normal,
+2025-10-23,11:52,128.30,Uber,Transportation,Seattle,normal,
+2025-10-23,22:17,4125.60,Foreign Vendor XYZ,Travel,Singapore,flagged,Foreign Vendor Activity
+2025-10-24,07:05,58.90,Starbucks,Food & Dining,Portland,normal,
+2025-10-24,18:42,982.35,Apple Store,Electronics,San Jose,suspicious,Large transaction detected
+2025-10-25,10:14,245.00,Amazon,Shopping,Los Angeles,normal,
+2025-10-25,21:36,2975.00,Crypto Exchange,Investments,Remote,flagged,High Amount Transaction
+2025-10-26,06:55,63.44,Shell Gas,Gas & Fuel,Phoenix,normal,
+2025-10-26,23:11,1520.00,International Transfer,Banking,Zurich,suspicious,Unusual time of transaction
+2025-10-27,09:03,88.77,Netflix,Entertainment,Online,normal,
+2025-10-27,15:28,430.22,Delta Airlines,Travel,Atlanta,normal,
+2025-10-28,08:46,112.50,Target,Shopping,Denver,normal,
+2025-10-28,19:57,187.90,Best Buy,Electronics,Denver,normal,
+2025-10-29,05:12,1990.00,Foreign Vendor XYZ,Travel,Bangkok,flagged,Foreign Vendor Activity
+2025-10-29,13:34,72.15,McDonald's,Food & Dining,Chicago,normal,
+2025-10-30,11:21,54.32,Starbucks,Food & Dining,Austin,normal,
+2025-10-30,23:48,1687.45,Crypto Exchange,Investments,Remote,suspicious,Unusual time of transaction
+2025-10-31,09:42,308.80,Amazon,Shopping,Boston,normal,
+2025-10-31,17:10,142.67,Uber,Transportation,Boston,normal,
+2025-11-01,07:58,512.40,Apple Store,Electronics,New York,normal,
+2025-11-01,20:19,3275.90,International Transfer,Banking,London,flagged,High Amount Transaction
+2025-11-02,08:07,65.11,WholeFoods,Groceries,Seattle,normal,
+2025-11-02,14:55,284.33,Delta Airlines,Travel,New York,normal,
+2025-11-02,18:20,96.45,Spotify,Entertainment,Online,normal,
+2025-11-02,23:47,1955.75,Crypto Exchange,Investments,Remote,suspicious,Unusual time of transaction
+
